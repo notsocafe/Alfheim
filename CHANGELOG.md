@@ -11,6 +11,10 @@ and this project adheres to [Ragnarök Versioning](https://github.com/Red-Studio
 
 - Full compatibility with [Fluidlogged-API](https://github.com/jbredwards/Fluidlogged-API)
 
+### Fixed
+
+- Conflict with Nothirium, which overwrites `Block#getPackedLightmapCoords` too: Alfheim now injects at the head and cancels instead of overwriting
+
 ### Internal
 
 
