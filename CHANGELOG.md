@@ -11,6 +11,10 @@ and this project adheres to [Ragnarök Versioning](https://github.com/Red-Studio
 
 - Full compatibility with [Fluidlogged-API](https://github.com/jbredwards/Fluidlogged-API)
 
+### Fixed
+
+- `World#checkLightFor` is now injected at the head and cancelled instead of overwritten, so other mods that target the original body no longer conflict
+
 ### Internal
 
 
